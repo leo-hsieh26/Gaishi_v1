@@ -21,3 +21,17 @@
 
 - 文件以繁體中文撰寫，GLOSSARY 中的詞彙保持英文。
 - 程式碼、識別名稱、commit message 使用英文。
+
+## Agent skills
+
+### Issue tracker
+
+Issue 與 spec 存放於 GitHub Issues（leo-hsieh26/Gaishi_v1），以 `gh` CLI 操作。詳見 `docs/agents/issue-tracker.md`。
+
+### Triage labels
+
+使用五個預設 triage label：`needs-triage`、`needs-info`、`ready-for-agent`、`ready-for-human`、`wontfix`。詳見 `docs/agents/triage-labels.md`。
+
+### Domain docs
+
+Single-context：repo 根目錄的 `GLOSSARY.md` 與 `docs/adr/`。詳見 `docs/agents/domain.md`。
